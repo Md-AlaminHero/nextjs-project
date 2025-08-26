@@ -7,7 +7,12 @@ The project uses **mock product data** (iPhones) and **Tailwind CSS** for stylin
 
 ## ⚡ Setup & Installation
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/your-username/nextjs-products.git
-   cd nextjs-products
+### 1. Setup Next.js
+```bash
+npx create-next-app@latest my-project
+cd my-project
+
+install tailwind css and daisyUI
+
+### 2. Route Summery
+home page, about page and all product list page and a log in button
