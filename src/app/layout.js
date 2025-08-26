@@ -24,15 +24,15 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <div className="bg-[#010313]">
-          <div className="bg-[#201235]">
+        <div className="bg-white">
+          <div className="bg-teal-900">
             <Navbar></Navbar>
           </div>
           <main className=" place-items-center place-content-center">
             {children}
           </main>
 
-          <footer className=" ">
+          <footer className="">
             <Footer></Footer>
           </footer>
         </div>

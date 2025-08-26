@@ -3,7 +3,7 @@ import React from 'react'
 export default function Footer() {
     return (
         <div>
-            <footer className="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+            <footer className="footer bg-teal-900 sm:footer-horizontal text-neutral-content p-10">
                 <aside>
                     <svg
                         width="50"

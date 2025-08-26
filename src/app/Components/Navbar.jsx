@@ -4,7 +4,7 @@ import { CiLogin } from "react-icons/ci";
 
 export default function
     () {
-    return (      
+    return (
         <div className="navbar max-w-10/12 mx-auto">
             <div className="navbar-start">
                 <div className="dropdown">
@@ -15,20 +15,24 @@ export default function
                         tabIndex={0}
                         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
                         <Link href='/'>
-                            <li className='text-white'><a>Home</a></li>
+                            <li className='text-teal-600'><a>Home</a></li>
                         </Link>
-                        <li className='text-white'><a>Product List</a></li>
-                        <li className='text-white'><a>About</a></li>
+                        <Link href='/products'>
+                            <li className='text-teal-600'><a>Product List</a></li>
+                        </Link>
+                        <Link href='/about'>
+                            <li className='text-teal-600'><a>About</a></li>
+                        </Link>
                     </ul>
                 </div>
-                <a className="text-white">ToolsStation</a>
+                <a className="text-white">GadgetStore</a>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
                     <Link href='/'>
                         <li className='text-white'><a>Home</a></li>
                     </Link>
-                    <Link href='/services'>
+                    <Link href='/products'>
                         <li className='text-white'><a>ProductList</a></li>
                     </Link>
                     <Link href='/about'>
@@ -37,7 +41,7 @@ export default function
                 </ul>
             </div>
             <div className='navbar-end'>
-                <Link href='/register'>
+                <Link href='/'>
                     <div className="navbar-end flex gap-1 ">
                         <p className='text-white'><CiLogin /></p>
                         <a className='text-white'>Login</a>
